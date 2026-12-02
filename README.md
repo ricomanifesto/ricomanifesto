@@ -1,6 +1,6 @@
 # Michael Rico
 
-I'm a Staff Threat Hunter in Chicago. I build security tools around one rule: a finding is only useful if someone else can check how you got it. Each project below keeps its primary sources, scoring limits, and run history in plain view so you can verify a result before acting on it.
+I'm based in Chicago and build security tools around one rule: a finding is only useful if someone else can check how you got it. Each project below keeps its primary sources, scoring limits, and run history in plain view so you can verify a result before acting on it.
 
 I write about security systems and share project updates at [ricomanifesto.com](https://ricomanifesto.com/) and in [Security & GRC Notes](https://newsletter.ricomanifesto.com/).
 
