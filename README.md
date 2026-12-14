@@ -9,7 +9,7 @@
 
 I’m based in Chicago and work on threat intelligence, detection engineering, and incident response.
 
-<a href="https://ricomanifesto.com/projects/sentrysearch/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ricomanifesto.com/images/SentrySearch-dark-640.webp"><img align="right" width="148" alt="SentrySearch case study" src="https://ricomanifesto.com/images/SentrySearch-640.webp"></picture></a>
+<a href="https://ricomanifesto.com/projects/sentrysearch/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ricomanifesto.com/images/SentrySearch-dark-640.webp"><img align="right" width="112" alt="SentrySearch case study" src="https://ricomanifesto.com/images/SentrySearch-640.webp"></picture></a>
 
 Say I approve a [SentrySearch](https://github.com/ricomanifesto/SentrySearch) report on Monday and rerun the evaluation on Tuesday.
 
