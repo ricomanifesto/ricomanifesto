@@ -1,18 +1,26 @@
-# Michael Rico
+<a href="https://ricomanifesto.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="./chicago-dark.webp"><img alt="Hi, I’m Michael." width="100%" src="./chicago.webp"></picture></a>
 
-I'm based in Chicago and build security tools around one rule: a finding is only useful if someone else can check how you got it. Each project below keeps its primary sources, scoring limits, and run history in plain view so you can verify a result before acting on it.
+<p align="center">
+  <a href="https://ricomanifesto.com/">Portfolio</a> ·
+  <a href="https://ricomanifesto.com/writing/">Writing</a> ·
+  <a href="https://newsletter.ricomanifesto.com/">Newsletter</a> ·
+  <a href="https://www.linkedin.com/in/ricomanifesto">LinkedIn</a>
+</p>
 
-I write about security systems and share project updates at [ricomanifesto.com](https://ricomanifesto.com/) and in [Security & GRC Notes](https://newsletter.ricomanifesto.com/).
+I’m based in Chicago and work on threat intelligence, detection engineering, and incident response.
 
-## Projects
+<a href="https://ricomanifesto.com/projects/sentrysearch/"><picture><source media="(prefers-color-scheme: dark)" srcset="https://ricomanifesto.com/images/SentrySearch-dark-640.webp"><img align="right" width="148" alt="SentrySearch case study" src="https://ricomanifesto.com/images/SentrySearch-640.webp"></picture></a>
 
-- **[SentrySearch](https://github.com/ricomanifesto/SentrySearch)** ([Live](https://sentrysearch.ricomanifesto.com/)): Researches malware, attack tools, and exposed software into structured profiles with linked sources, detection ideas, saved reports, and section quality scores.
-- **[SentryDigest](https://github.com/ricomanifesto/SentryDigest)** ([Live](https://sentrydigest.ricomanifesto.com/)): Polls public security feeds and publishes a scheduled three-hour briefing with UTC timestamps, feed health checks, and an archive of past issues.
-- **[SentryInsight](https://github.com/ricomanifesto/SentryInsight)** ([Live](https://sentryinsight.ricomanifesto.com/)): Tracks active CVE exploitation in dated reports covering affected products, attack details, and patching priorities. If a new run fails validation, it keeps the last verified report live.
-- **[GRCInsight](https://github.com/ricomanifesto/GRCInsight)** ([Live](https://grcinsight.ricomanifesto.com/)): Maps regulatory and security updates to common control frameworks, attaches each issue's source list, and logs whether every scheduled run was published, kept as-is, or rejected.
+Say I approve a [SentrySearch](https://github.com/ricomanifesto/SentrySearch) report on Monday and rerun the evaluation on Tuesday.
 
-## Links
+If you ask me whether I’ve reviewed the report, I’ll tell you I have. Then you share your screen, and I’m looking at the results for the first time.
 
-- [Portfolio & Writing](https://ricomanifesto.com/writing/)
-- [Security & GRC Notes (Newsletter)](https://newsletter.ricomanifesto.com/)
-- [LinkedIn](https://www.linkedin.com/in/ricomanifesto)
+I’d been [saving the approval](https://ricomanifesto.com/writing/what-overwriting-state-hid-in-my-security-tools/) on the report itself. Leaving it there made it look like I’d signed off on Tuesday’s results. Clearing it erased Monday’s review.
+
+I ended up [saving each review](https://github.com/ricomanifesto/SentrySearch/blob/4fb0083a059a321a7a524dac85ab5226dc60fae0/src/storage/report_service.py#L649-L681) with the evaluation it belonged to. [The test](https://github.com/ricomanifesto/SentrySearch/blob/4fb0083a059a321a7a524dac85ab5226dc60fae0/tests/test_report_service.py#L338-L375) checks that Monday’s approval is still there and Tuesday’s results are unreviewed.
+
+I built [SentryDigest](https://sentrydigest.ricomanifesto.com/), [SentryInsight](https://sentryinsight.ricomanifesto.com/), and [GRCInsight](https://grcinsight.ricomanifesto.com/) to spend less time checking websites for security advisories and regulatory changes. It occurred to me that I’d just given myself three more websites to check.
+
+So I put the day’s findings in [one evening email](https://newsletter.ricomanifesto.com/).
+
+Outside of work, I read a lot about geopolitics, security history, and how people make decisions with incomplete information.
