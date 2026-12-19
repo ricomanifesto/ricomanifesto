@@ -4,7 +4,8 @@
   <a href="https://ricomanifesto.com/">Portfolio</a> ·
   <a href="https://ricomanifesto.com/writing/">Writing</a> ·
   <a href="https://newsletter.ricomanifesto.com/">Newsletter</a> ·
-  <a href="https://www.linkedin.com/in/ricomanifesto">LinkedIn</a>
+  <a href="https://www.linkedin.com/in/ricomanifesto">LinkedIn</a> ·
+  <a href="https://x.com/ricomanifesto">X</a>
 </p>
 
 I’m based in Chicago and work on threat intelligence, detection engineering, and incident response.
